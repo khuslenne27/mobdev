@@ -2,7 +2,7 @@ export const datas = [
   {
     cid: 1,
     cname: "Амьтан",
-    cicon: "animal_icon",
+    cicon: "cat",
     csound: "\\sound\\cat\\1.mp3",
     subcat: [
       {
@@ -142,7 +142,7 @@ export const datas = [
   {
     cid: 2,
     cname: "Жимс, хүнс",
-    cicon: "food_icon",
+    cicon: "carrot",
     csound: "\\sound\\cat\\2.mp3",
     subcat: [
       {
@@ -282,7 +282,7 @@ export const datas = [
   {
     cid: 3,
     cname: "Тээврийн хэрэгсэл",
-    cicon: "transport_icon",
+    cicon: "car",
     csound: "\\sound\\cat\\3.mp3",
     subcat: [
       {
