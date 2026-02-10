@@ -1,11 +1,16 @@
 import { StyleSheet, Text, View } from "react-native";
-
+import { datas } from "./data/babydata";
 export default function Page() {
+  const first = datas[0];
+  const firstsub = datas[0].subcat[0]
+  const firstitem = datas[0].subcat[0].item[0]
   return (
     <View style={styles.container}>
       <View style={styles.main}>
         <Text style={styles.title}>Hello World</Text>
-        <Text style={styles.subtitle}>This is the first page of your app.</Text>
+        <Text style={styles.subtitle}>{first.cname}</Text>
+        <Text style={styles.subtitle}>{firstsub.sname}</Text>
+        <Text style={styles.subtitle}>{firstitem.iname}</Text>
       </View>
     </View>
   );
